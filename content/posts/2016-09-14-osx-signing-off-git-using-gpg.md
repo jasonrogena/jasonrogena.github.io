@@ -8,7 +8,7 @@ tags: [Git, GPG]
 
 Signing Git commits using GPG isn't a requirement in most projects. It is however a nice to have feature, especially in cases where it is important for you to have your identity as the commiter verified. This prevents, for instance, an impersonator from going undetected when they submit a commit as you. It's in Ona's best interest to verify the identity of contributors linked to us in the numerous data collection projects we contribute code to, mainly to prevent this [totally plausible horror story](https://mikegerwitz.com/papers/git-horror-story) presented by Mike Gerwitz from happening.
 
-Here are instructions on how to set up GPG signing on OSX. Those of the 'Linux master race' should be able to easily follow.
+Here are instructions on how to set up GPG signing on OSX. Those using Linux should be able to easily follow.
 
 Make sure you have gpg2 installed by running:
 
